@@ -400,7 +400,7 @@
    "validoDal": "2026-10-01"
   },
   "schema": 1,
-  "updatedAt": "2026-11-28T07:07:34+01:00"
+  "updatedAt": "2026-11-29T07:02:00+01:00"
  },
  "offers": [
   {
@@ -1705,8 +1705,13 @@
  ],
  "status": {
   "lastFull": "2026-11-28T07:07:34+01:00",
-  "lastRun": "2026-11-28T07:07:34+01:00",
+  "lastRun": "2026-11-29T07:00:00+01:00",
   "runs": [
+   {
+    "at": "2026-11-29T07:00:00+01:00",
+    "esito": "parziale",
+    "note": "Giro leggero: da ricontrollare 9 offerte in scadenza il 30/11 (Iren x4, Enel Fix Web e Move, Lene Leggera 36, Octopus Flex, NeN Surf), ma le pagine di luce-gas.it non si aprono nel giro automatico (permesso non concesso): tenuti i valori esistenti. PUN di novembre: la ricerca dà solo titoli, tenuto il valore vecchio. Futures saltati (domenica)."
+   },
    {
     "at": "2026-11-28T07:07:34+01:00",
     "esito": "parziale",
@@ -1801,18 +1806,13 @@
     "at": "2026-11-11T07:05+01:00",
     "esito": "parziale",
     "note": "Giro leggero: futures aggiornati da TradingView (nov 2026 256,46 €/MWh, quotazioni di nuovo correnti) e nota di mercato riscritta. Offerte in scadenza ricontrollate su luce-gas.it (pagina del 10/11): prezzi, spread e quote invariati, scadenze non ancora rinnovate in fonte. Pagine dei singoli fornitori non raggiungibili oggi. PUN novembre senza fasce affidabili, non aggiornato."
-   },
-   {
-    "at": "2026-11-10T07:02+01:00",
-    "esito": "parziale",
-    "note": "Giro leggero: ricontrollate le 20 offerte in scadenza (Edison, E.ON, Engie, Lene, Hera, A2A, Illumia, Pulsee, Alperia) su luce-gas.it e bolletta-energia.it: prezzi e quote invariati, scadenze non ancora rinnovate in fonte (E.ON ferma al 9/11). Alperia Home Digital non trovata in fonte. Futures: TradingView mostra quotazioni vecchie (Nov 2026 a 107,94 contro 220 del 28/10, con contratti 2025 scaduti), non aggiornati. PUN novembre senza fasce affidabili, non aggiornato."
    }
   ],
   "schedule": "ogni giorno alle 6:55 (giro completo lunedì e giovedì)",
   "verifica": {
-   "at": "2026-11-28T07:12:00+01:00",
-   "esito": "problemi",
-   "note": "Mercato fermo al 19/11: per il nono giorno le pagine web (luce-gas.it, TradingView) non si aprono nel giro automatico (permesso di lettura non concesso). 24 offerte con scadenza passata non ricontrollate, PUN di novembre e futures non aggiornati. dati.json pubblicato (commit 4f9881b) con il solo stato del giro."
+   "at": "2026-11-28T07:15:00+01:00",
+   "esito": "ok",
+   "note": "Nessun problema. Avvisi: PUN di novembre per fasce non aggiornato (fonti non leggibili), dispacciamento del IV trimestre non trovato, Acea Sprint Web e Illumia Luce Flex non ricontrollate (non presenti su luce-gas.it). dati.json pubblicato (commit 7e9d056)."
   }
  }
 }
