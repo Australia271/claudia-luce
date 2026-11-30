@@ -400,7 +400,7 @@
    "validoDal": "2026-10-01"
   },
   "schema": 1,
-  "updatedAt": "2026-11-29T07:02:00+01:00"
+  "updatedAt": "2026-11-30T07:02:24+01:00"
  },
  "offers": [
   {
@@ -1705,8 +1705,13 @@
  ],
  "status": {
   "lastFull": "2026-11-28T07:07:34+01:00",
-  "lastRun": "2026-11-29T07:00:00+01:00",
+  "lastRun": "2026-11-30T07:02:24+01:00",
   "runs": [
+   {
+    "at": "2026-11-30T07:02:24+01:00",
+    "esito": "parziale",
+    "note": "Giro completo: nessun dato cambiato. Le pagine di luce-gas.it e papernest.it non si aprono nel giro automatico (permesso non concesso), quindi offerte non ricontrollate; 9 offerte scadono oggi 30/11. PUN di novembre: trovati solo media MTD dubbia al 17/11 (comparasemplice) e indice Selectra non GME, senza fasce: tenuto il valore vecchio. Futures saltati (lunedi)."
+   },
    {
     "at": "2026-11-29T07:00:00+01:00",
     "esito": "parziale",
@@ -1801,18 +1806,13 @@
     "at": "2026-11-12T07:20+01:00",
     "esito": "parziale",
     "note": "Giro completo: futures aggiornati da TradingView (nov 2026 250,78 €/MWh) e nota riscritta. E.ON aggiornate da luce-gas.it (10-11/11): Click Verde 0,1769, Insieme 0,1762, Click Per 24 0,1913 €/kWh, nuove scadenze 19-26/11; Luce Premia non più in elenco, disattivata. Aggiunta Wind Tre 50 Special (PUN+0,0278). Edison, Enel, Sorgenia, Octopus, Plenitude, Iren, NeN confermate invariate. PUN novembre senza fasce affidabili, non aggiornato. Pagine Hera, Octopus, A2A e confronto offerte-luce non raggiungibili."
-   },
-   {
-    "at": "2026-11-11T07:05+01:00",
-    "esito": "parziale",
-    "note": "Giro leggero: futures aggiornati da TradingView (nov 2026 256,46 €/MWh, quotazioni di nuovo correnti) e nota di mercato riscritta. Offerte in scadenza ricontrollate su luce-gas.it (pagina del 10/11): prezzi, spread e quote invariati, scadenze non ancora rinnovate in fonte. Pagine dei singoli fornitori non raggiungibili oggi. PUN novembre senza fasce affidabili, non aggiornato."
    }
   ],
   "schedule": "ogni giorno alle 6:55 (giro completo lunedì e giovedì)",
   "verifica": {
-   "at": "2026-11-28T07:15:00+01:00",
+   "at": "2026-11-29T07:05:00+01:00",
    "esito": "ok",
-   "note": "Nessun problema. Avvisi: PUN di novembre per fasce non aggiornato (fonti non leggibili), dispacciamento del IV trimestre non trovato, Acea Sprint Web e Illumia Luce Flex non ricontrollate (non presenti su luce-gas.it). dati.json pubblicato (commit 7e9d056)."
+   "note": "Nessun problema (corretto market.updatedAt). Avvisi: luce-gas.it non leggibile, 9 offerte in scadenza il 30/11 non ricontrollate; PUN di novembre non aggiornato; dispacciamento IV trim. non trovato. dati.json pubblicato (commit c6d9133)."
   }
  }
 }
