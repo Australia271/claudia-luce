@@ -400,7 +400,7 @@
    "validoDal": "2026-10-01"
   },
   "schema": 1,
-  "updatedAt": "2026-11-30T07:02:24+01:00"
+  "updatedAt": "2026-12-01T07:01:03+01:00"
  },
  "offers": [
   {
@@ -1705,8 +1705,13 @@
  ],
  "status": {
   "lastFull": "2026-11-28T07:07:34+01:00",
-  "lastRun": "2026-11-30T07:02:24+01:00",
+  "lastRun": "2026-12-01T07:01:03+01:00",
   "runs": [
+   {
+    "at": "2026-12-01T07:01:03+01:00",
+    "esito": "parziale",
+    "note": "Giro leggero: nessun dato cambiato. Le pagine di luce-gas.it e TradingView non si aprono nel giro automatico (permesso non concesso): 18 offerte scadute o in scadenza (Enel, Iren, Edison, Engie, Pulsee, Lene, NeN, Octopus) non ricontrollate, tenuti i valori. PUN di novembre: la ricerca dà solo titoli, tenuto il valore vecchio. Futures: nessun valore trovato, tenuti quelli del 28/11."
+   },
    {
     "at": "2026-11-30T07:02:24+01:00",
     "esito": "parziale",
@@ -1801,18 +1806,13 @@
     "at": "2026-11-13T07:02+01:00",
     "esito": "parziale",
     "note": "Giro leggero: Edison rinnovate su luce-gas.it (12/11), scadenza 18/11; Easy Fix scesa da 0,237 a 0,229 €/kWh. Altre offerte in scadenza (Enel, Engie, Sorgenia, A2A Full, Illumia, Bluenergy, Lene) ricontrollate: invariate, scadenze non ancora rinnovate in fonte. Futures: TradingView mostra quotazioni vecchie, non aggiornati. PUN novembre senza fasce affidabili, non aggiornato."
-   },
-   {
-    "at": "2026-11-12T07:20+01:00",
-    "esito": "parziale",
-    "note": "Giro completo: futures aggiornati da TradingView (nov 2026 250,78 €/MWh) e nota riscritta. E.ON aggiornate da luce-gas.it (10-11/11): Click Verde 0,1769, Insieme 0,1762, Click Per 24 0,1913 €/kWh, nuove scadenze 19-26/11; Luce Premia non più in elenco, disattivata. Aggiunta Wind Tre 50 Special (PUN+0,0278). Edison, Enel, Sorgenia, Octopus, Plenitude, Iren, NeN confermate invariate. PUN novembre senza fasce affidabili, non aggiornato. Pagine Hera, Octopus, A2A e confronto offerte-luce non raggiungibili."
    }
   ],
   "schedule": "ogni giorno alle 6:55 (giro completo lunedì e giovedì)",
   "verifica": {
-   "at": "2026-11-29T07:05:00+01:00",
+   "at": "2026-11-30T07:10:00+01:00",
    "esito": "ok",
-   "note": "Nessun problema (corretto market.updatedAt). Avvisi: luce-gas.it non leggibile, 9 offerte in scadenza il 30/11 non ricontrollate; PUN di novembre non aggiornato; dispacciamento IV trim. non trovato. dati.json pubblicato (commit c6d9133)."
+   "note": "Nessun problema. Avvisi: luce-gas.it e papernest.it non leggibili (permesso non concesso), offerte non ricontrollate e 9 in scadenza il 30/11; PUN di novembre non aggiornato; dispacciamento IV trim. non trovato. dati.json pubblicato (commit ce8b241)."
   }
  }
 }
