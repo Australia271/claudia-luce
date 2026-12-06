@@ -400,7 +400,7 @@
    "validoDal": "2026-10-01"
   },
   "schema": 1,
-  "updatedAt": "2026-12-05T07:30:00+01:00"
+  "updatedAt": "2026-12-06T07:15:00+01:00"
  },
  "offers": [
   {
@@ -1706,8 +1706,13 @@
  ],
  "status": {
   "lastFull": "2026-11-28T07:07:34+01:00",
-  "lastRun": "2026-12-05T07:55:00+01:00",
+  "lastRun": "2026-12-06T07:10:00+01:00",
   "runs": [
+   {
+    "at": "2026-12-06T07:10:00+01:00",
+    "esito": "parziale",
+    "note": "Giro leggero (domenica, niente futures): nessun dato cambiato. GME e luce-gas.it non raggiungibili dal giro automatico (permesso non concesso): PUN di novembre non aggiunto, Acea Sprint Web (scade il 6/12) non ricontrollata. PUN di dicembre: trovati solo valori giornalieri (~0,31-0,32 €/kWh il 3-4/12) senza fasce, tenuti i valori vecchi."
+   },
    {
     "at": "2026-12-05T07:55:00+01:00",
     "esito": "parziale",
@@ -1802,18 +1807,13 @@
     "at": "2026-11-15T07:01+01:00",
     "esito": "parziale",
     "note": "Giro leggero: nessun valore cambiato. Futures non aggiornati (domenica). PUN novembre: fonti discordanti (selectra 0,449 €/kWh, comparasemplice 0,243 €/kWh al 8/11), nessun dato affidabile, lasciato com'è. Pagine delle 11 offerte scadute o in scadenza (Iren, Enel Move/Wow, A2A Full, Engie Vedo Chiaro, Illumia, Pulsee Relax, WindTre 50 Special) non apribili oggi."
-   },
-   {
-    "at": "2026-11-14T07:35+01:00",
-    "esito": "parziale",
-    "note": "Giro leggero: futures aggiornati da TradingView (nov 2026 255,20 €/MWh) e nota riscritta. Da luce-gas.it (12-13/11): Engie Punto Fisso 12 scesa a 0,215 €/kWh, Enel Fix Web salita a 0,2145 €/kWh (scad. 30/11), Lene Leggera 24 a 0,1794 €/kWh e 7 €/mese, Sorgenia e Bluenergy rinnovate invariate. Pagine dei singoli fornitori non raggiungibili (Enel Move/Wow, A2A Full, Illumia, Pulsee, Iren, Engie Vedo Chiaro non ricontrollate). PUN novembre senza fasce affidabili, non aggiornato."
    }
   ],
   "schedule": "ogni giorno alle 6:55 (giro completo lunedì e giovedì)",
   "verifica": {
-   "at": "2026-12-01T07:10:00+01:00",
+   "at": "2026-12-05T08:00:00+01:00",
    "esito": "ok",
-   "note": "Nessun problema dopo la correzione di market.updatedAt. Avvisi: luce-gas.it e TradingView non leggibili (permesso non concesso), 9 offerte con prezzo scaduto il 30/11 e altre 9 in scadenza il 2/12 non ricontrollate; PUN di novembre e futures non aggiornati; dispacciamento IV trim. non trovato. dati.json pubblicato (commit 14464e3)."
+   "note": "Nessun problema dopo il ricontrollo delle 22 offerte scadute. Avvisi: dispacciamento IV trim. non trovato, PUN mese corrente fermo a ottobre (GME non raggiungibile), 3 offerte non ricontrollate da 10 giorni (Acea scade il 6/12). dati.json pubblicato (commit c8db455)."
   }
  }
 }
