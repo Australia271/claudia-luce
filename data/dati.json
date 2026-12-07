@@ -117,9 +117,9 @@
    "unita": "€/MWh",
    "url": "https://it.tradingview.com/symbols/ICEENDEX-IPB1!/contracts"
   },
-  "notaMercato": "Il PUN resta alto: ottobre 0,231 €/kWh (dato GME) e a fine novembre i valori giornalieri erano intorno a 0,24 €/kWh. I futures del 5/12 vedono un inverno caro (0,255 €/kWh a dicembre, 0,235-0,224 a gennaio-febbraio, 0,19 a marzo), poi un calo verso 0,145-0,16 €/kWh tra primavera ed estate 2027. Oggi conviene il prezzo fisso: le offerte migliori costano tra 0,158 e 0,185 €/kWh, meno del PUN attuale.",
+  "notaMercato": "Il PUN continua a salire: novembre 0,249 €/kWh (dato GME), dopo 0,231 a ottobre, e a inizio dicembre i valori giornalieri sono ancora più alti. I futures (5/12) vedono un inverno caro (0,255 €/kWh a dicembre, 0,235-0,224 a gennaio-febbraio), poi un calo verso 0,145-0,16 €/kWh tra primavera ed estate 2027. Oggi conviene il prezzo fisso: le offerte migliori costano tra 0,153 e 0,185 €/kWh, molto meno del PUN attuale.",
   "pun": {
-   "fonte": "GME, Prezzo medio per fasce (PUN Index); ottobre 2026 da powergas.it (fasce) ed energiachiara.it (mono) su dati GME",
+   "fonte": "GME, Prezzo medio per fasce (PUN Index); ottobre 2026 da powergas.it ed energiachiara.it, novembre 2026 da thequestion.it (fasce) e switcho.it (mono) su dati GME",
    "meseCorrente": {
     "aggiornatoAl": "2026-10-03",
     "f1": 0.21057,
@@ -284,6 +284,13 @@
      "f3": 0.21588,
      "mese": "2026-10",
      "mono": 0.23082
+    },
+    {
+     "f1": 0.2743,
+     "f2": 0.2592,
+     "f3": 0.2251,
+     "mese": "2026-11",
+     "mono": 0.24885
     }
    ],
    "url": "https://gme.mercatoelettrico.org/it-it/Home/Pubblicazioni/PrezzoMedioFasce"
@@ -295,9 +302,9 @@
     "f3": 0.916
    },
    "11": {
-    "f1": 1.107,
-    "f2": 1.059,
-    "f3": 0.901
+    "f1": 1.105,
+    "f2": 1.05,
+    "f3": 0.903
    },
    "12": {
     "f1": 1.144,
@@ -400,11 +407,11 @@
    "validoDal": "2026-10-01"
   },
   "schema": 1,
-  "updatedAt": "2026-12-06T07:15:00+01:00"
+  "updatedAt": "2026-12-07T07:08:49+01:00"
  },
  "offers": [
   {
-   "aggiornato": "2026-11-28",
+   "aggiornato": "2026-12-07",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -428,7 +435,7 @@
    "validoFino": "2026-12-09"
   },
   {
-   "aggiornato": "2026-11-28",
+   "aggiornato": "2026-12-07",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -449,7 +456,7 @@
    "validoFino": "2027-01-10"
   },
   {
-   "aggiornato": "2026-11-28",
+   "aggiornato": "2026-12-07",
    "attiva": true,
    "durataMesi": 24,
    "fasce": "mono",
@@ -497,7 +504,7 @@
    "validoFino": "2026-12-09"
   },
   {
-   "aggiornato": "2026-11-28",
+   "aggiornato": "2026-12-07",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -518,8 +525,8 @@
    "validoFino": "2026-12-09"
   },
   {
-   "aggiornato": "2026-10-03",
-   "attiva": true,
+   "aggiornato": "2026-12-07",
+   "attiva": false,
    "fasce": "mono",
    "fonte": {
     "data": "2026-10-02",
@@ -529,6 +536,7 @@
    "fornitore": "Acea Energia",
    "id": "acea-sprint-web-luce",
    "nome": "Sprint Web Luce",
+   "note": "Scaduta il 6/12: la scheda su luce-gas.it è ferma al 2/10 e non rinnovata; dal 1/1/2027 Acea Energia passa in Plenitude.",
    "quotaFissaMese": 10,
    "requisiti": [
     "online"
@@ -640,7 +648,7 @@
    "validoFino": "2026-12-11"
   },
   {
-   "aggiornato": "2026-12-05",
+   "aggiornato": "2026-12-07",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -670,7 +678,7 @@
    "validoFino": "2026-12-09"
   },
   {
-   "aggiornato": "2026-12-05",
+   "aggiornato": "2026-12-07",
    "attiva": true,
    "durataMesi": 12,
    "fasce": "mono",
@@ -697,7 +705,7 @@
    "validoFino": "2026-12-09"
   },
   {
-   "aggiornato": "2026-12-05",
+   "aggiornato": "2026-12-07",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -722,7 +730,7 @@
    "validoFino": "2026-12-09"
   },
   {
-   "aggiornato": "2026-12-05",
+   "aggiornato": "2026-12-07",
    "attiva": true,
    "durataMesi": 12,
    "fasce": "mono",
@@ -753,7 +761,7 @@
    "validoFino": "2026-12-09"
   },
   {
-   "aggiornato": "2026-12-05",
+   "aggiornato": "2026-12-07",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -778,7 +786,7 @@
    "validoFino": "2026-12-09"
   },
   {
-   "aggiornato": "2026-12-05",
+   "aggiornato": "2026-12-07",
    "attiva": true,
    "durataMesi": 36,
    "fasce": "mono",
@@ -830,7 +838,26 @@
    "validoFino": "2026-10-22"
   },
   {
-   "aggiornato": "2026-12-05",
+   "aggiornato": "2026-12-07",
+   "attiva": true,
+   "fasce": "mono",
+   "fonte": {
+    "data": "2026-12-04",
+    "nome": "luce-gas.it (Selectra)",
+    "url": "https://luce-gas.it/fornitori/enel/offerte"
+   },
+   "fornitore": "Enel Energia",
+   "id": "enel-flex-luce",
+   "nome": "Flex Luce",
+   "quotaFissaMese": 12,
+   "spread": {
+    "mono": 0.02
+   },
+   "tipo": "indicizzato",
+   "validoFino": "2027-01-11"
+  },
+  {
+   "aggiornato": "2026-12-07",
    "attiva": true,
    "durataMesi": 24,
    "fasce": "mono",
@@ -899,7 +926,7 @@
    "validoFino": "2026-11-18"
   },
   {
-   "aggiornato": "2026-12-05",
+   "aggiornato": "2026-12-07",
    "attiva": true,
    "durataMesi": 24,
    "fasce": "mono",
@@ -945,7 +972,7 @@
    "validoFino": "2026-12-16"
   },
   {
-   "aggiornato": "2026-12-05",
+   "aggiornato": "2026-12-07",
    "attiva": true,
    "durataMesi": 12,
    "fasce": "mono",
@@ -967,7 +994,7 @@
    "verde": true
   },
   {
-   "aggiornato": "2026-12-05",
+   "aggiornato": "2026-12-07",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -993,25 +1020,25 @@
    "validoFino": "2026-12-10"
   },
   {
-   "aggiornato": "2026-11-28",
-   "attiva": false,
+   "aggiornato": "2026-12-07",
+   "attiva": true,
    "durataMesi": 12,
    "fasce": "mono",
    "fonte": {
-    "data": "2026-11-27",
+    "data": "2026-12-05",
     "nome": "luce-gas.it (Selectra)",
     "url": "https://luce-gas.it/fornitori/eon/offerte"
    },
    "fornitore": "E.ON",
    "id": "eon-insieme",
    "nome": "Insieme Luce",
-   "note": "Su luce-gas.it (27/11) risulta scaduta il 26/11 e non rinnovata.",
+   "note": "Di nuovo in vendita su luce-gas.it (5/12): 0,1529 €/kWh, 9 €/mese, fino al 10/12.",
    "prezzo": {
-    "mono": 0.1762
+    "mono": 0.1529
    },
    "quotaFissaMese": 9,
    "tipo": "fisso",
-   "validoFino": "2026-11-19"
+   "validoFino": "2026-12-10"
   },
   {
    "aggiornato": "2026-11-28",
@@ -1242,7 +1269,7 @@
    "validoFino": "2026-11-01"
   },
   {
-   "aggiornato": "2026-12-05",
+   "aggiornato": "2026-12-07",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -1268,7 +1295,7 @@
    "validoFino": "2026-12-21"
   },
   {
-   "aggiornato": "2026-12-05",
+   "aggiornato": "2026-12-07",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -1289,7 +1316,7 @@
    "validoFino": "2026-12-21"
   },
   {
-   "aggiornato": "2026-12-05",
+   "aggiornato": "2026-12-07",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -1310,7 +1337,7 @@
    "validoFino": "2026-12-21"
   },
   {
-   "aggiornato": "2026-12-05",
+   "aggiornato": "2026-12-07",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -1332,31 +1359,26 @@
    "verde": true
   },
   {
-   "aggiornato": "2026-11-28",
-   "attiva": false,
+   "aggiornato": "2026-12-07",
+   "attiva": true,
    "durataMesi": 24,
    "fasce": "mono",
    "fonte": {
-    "data": "2026-11-20",
+    "data": "2026-12-04",
     "nome": "luce-gas.it (Selectra)",
-    "url": "https://luce-gas.it/confronto/offerte-luce"
+    "url": "https://luce-gas.it/fornitori/lene/offerte"
    },
    "fornitore": "Lene",
    "id": "lene-leggera-24",
    "nome": "Leggera Luce 24",
-   "note": "Non più presente su luce-gas.it (27/11): al suo posto Leggera Luce 36.",
+   "note": "Di nuovo in vendita su luce-gas.it (4/12): 0,1824 €/kWh, 7 €/mese, fino al 14/12. Nessuno sconto sulla sola luce.",
    "prezzo": {
-    "mono": 0.1794
+    "mono": 0.1824
    },
    "quotaFissaMese": 7,
-   "sconti": [
-    {
-     "descrizione": "Sconto annuo",
-     "euroAnno": 15
-    }
-   ],
+   "sconti": [],
    "tipo": "fisso",
-   "validoFino": "2026-11-19"
+   "validoFino": "2026-12-14"
   },
   {
    "aggiornato": "2026-12-05",
@@ -1433,7 +1455,7 @@
    "validoFino": "2026-11-04"
   },
   {
-   "aggiornato": "2026-12-05",
+   "aggiornato": "2026-12-07",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -1512,13 +1534,13 @@
    "verde": true
   },
   {
-   "aggiornato": "2026-12-05",
+   "aggiornato": "2026-12-07",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
-    "data": "2026-12-04",
+    "data": "2026-12-01",
     "nome": "luce-gas.it (Selectra)",
-    "url": "https://luce-gas.it/confronto/offerte-luce"
+    "url": "https://luce-gas.it/fornitori/octopus-energy/offerte"
    },
    "fornitore": "Octopus Energy",
    "id": "octopus-flex",
@@ -1557,21 +1579,21 @@
    "validoFino": "2026-12-03"
   },
   {
-   "aggiornato": "2026-11-28",
-   "attiva": false,
+   "aggiornato": "2026-12-07",
+   "attiva": true,
    "durataMesi": 24,
    "fasce": "mono",
    "fonte": {
-    "data": "2026-11-25",
+    "data": "2026-12-04",
     "nome": "luce-gas.it (Selectra)",
     "url": "https://luce-gas.it/fornitori/eni/offerte"
    },
    "fornitore": "Plenitude",
    "id": "plenitude-fixa-time-24",
    "nome": "Fixa Time 24 Luce",
-   "note": "Non più presente su luce-gas.it (25/11): al suo posto Fixa Black Friday Luce.",
+   "note": "Di nuovo in vendita su luce-gas.it (4/12): 0,1606 €/kWh (bioraria F1 0,1657, F23 0,1576), 12 €/mese, 5% di sconto con addebito diretto, fino al 15/12.",
    "prezzo": {
-    "mono": 0.1639
+    "mono": 0.1606
    },
    "quotaFissaMese": 12,
    "scontoEnergiaPct": {
@@ -1579,7 +1601,7 @@
     "pct": 5
    },
    "tipo": "fisso",
-   "validoFino": "2026-11-23"
+   "validoFino": "2026-12-15"
   },
   {
    "aggiornato": "2026-11-28",
@@ -1654,13 +1676,34 @@
    "verde": true
   },
   {
-   "aggiornato": "2026-12-05",
+   "aggiornato": "2026-12-07",
+   "attiva": true,
+   "durataMesi": 24,
+   "fasce": "mono",
+   "fonte": {
+    "data": "2026-12-04",
+    "nome": "luce-gas.it (Selectra)",
+    "url": "https://luce-gas.it/fornitori/sorgenia/offerte"
+   },
+   "fornitore": "Sorgenia",
+   "id": "sorgenia-next-energy-24",
+   "nome": "Next Energy 24 Luce",
+   "note": "Nessuno sconto indicato per la sola luce (la versione luce e gas ha 30 €/anno).",
+   "prezzo": {
+    "mono": 0.165
+   },
+   "quotaFissaMese": 9.5,
+   "tipo": "fisso",
+   "validoFino": "2026-12-10"
+  },
+  {
+   "aggiornato": "2026-12-07",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
     "data": "2026-12-04",
     "nome": "luce-gas.it (Selectra)",
-    "url": "https://luce-gas.it/confronto/offerte-luce"
+    "url": "https://luce-gas.it/fornitori/sorgenia/offerte"
    },
    "fornitore": "Sorgenia",
    "id": "sorgenia-puntuale",
@@ -1705,9 +1748,14 @@
   }
  ],
  "status": {
-  "lastFull": "2026-11-28T07:07:34+01:00",
-  "lastRun": "2026-12-06T07:10:00+01:00",
+  "lastFull": "2026-12-07T07:08:49+01:00",
+  "lastRun": "2026-12-07T07:08:49+01:00",
   "runs": [
+   {
+    "at": "2026-12-07T07:08:49+01:00",
+    "esito": "parziale",
+    "note": "Giro completo (lunedì, niente futures): aggiunto PUN di novembre 0,249 €/kWh (F1 0,274, F2 0,259, F3 0,225, da thequestion.it/switcho.it su dati GME; GME non raggiungibile) e ricalcolati i rapporti fasce. Ricontrollate su luce-gas.it 26 offerte: tornate in vendita Lene Leggera 24 (0,1824), Plenitude Fixa Time 24 (0,1606) ed E.ON Insieme (0,1529); nuove Enel Flex Luce (PUN+0,02) e Sorgenia Next Energy 24 (0,165); disattivata Acea Sprint Web (scaduta). PUN di dicembre: nessuna media con fasce, tenuto il valore vecchio. Pulsee, Illumia, Alperia Home Digital non ricontrollate."
+   },
    {
     "at": "2026-12-06T07:10:00+01:00",
     "esito": "parziale",
@@ -1802,18 +1850,13 @@
     "at": "2026-11-16T07:20+01:00",
     "esito": "parziale",
     "note": "Giro completo: A2A Full Luce salita a 0,213 €/kWh (scad. 25/11), Enel Move a 0,25 €/kWh (scad. 30/11), Pulsee Relax Fix scesa a 0,1909 €/kWh; Enel Wow e Illumia SicurInsieme non più in vendita; nuove A2A Start Luce, A2A Click Luce, Illumia Luce Flex. Altre offerte confermate da luce-gas.it 13/11. Futures non aggiornati (lunedì). PUN novembre: fonti incomplete (comparasemplice 0,294 €/kWh senza fasce), lasciato com'è. Iren, Engie Vedo Chiaro, WindTre: pagine non aggiornate dopo la scadenza."
-   },
-   {
-    "at": "2026-11-15T07:01+01:00",
-    "esito": "parziale",
-    "note": "Giro leggero: nessun valore cambiato. Futures non aggiornati (domenica). PUN novembre: fonti discordanti (selectra 0,449 €/kWh, comparasemplice 0,243 €/kWh al 8/11), nessun dato affidabile, lasciato com'è. Pagine delle 11 offerte scadute o in scadenza (Iren, Enel Move/Wow, A2A Full, Engie Vedo Chiaro, Illumia, Pulsee Relax, WindTre 50 Special) non apribili oggi."
    }
   ],
   "schedule": "ogni giorno alle 6:55 (giro completo lunedì e giovedì)",
   "verifica": {
-   "at": "2026-12-05T08:00:00+01:00",
+   "at": "2026-12-06T07:20:00+01:00",
    "esito": "ok",
-   "note": "Nessun problema dopo il ricontrollo delle 22 offerte scadute. Avvisi: dispacciamento IV trim. non trovato, PUN mese corrente fermo a ottobre (GME non raggiungibile), 3 offerte non ricontrollate da 10 giorni (Acea scade il 6/12). dati.json pubblicato (commit c8db455)."
+   "note": "Nessun problema (corretto market.updatedAt). Avvisi: PUN di novembre mancante e PUN mese corrente fermo a ottobre (GME non raggiungibile), dispacciamento IV trim. non trovato, Acea Sprint Web/Illumia Flex/WindTre non ricontrollate da 10 giorni. dati.json pubblicato (commit d9934ab)."
   }
  }
 }
