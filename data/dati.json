@@ -6,118 +6,118 @@
    "mesi": [
     {
      "mese": "2026-12",
-     "v": 255.44
+     "v": 229.79
     },
     {
      "mese": "2027-01",
-     "v": 235.15
+     "v": 206.32
     },
     {
      "mese": "2027-02",
-     "v": 223.84
+     "v": 198.13
     },
     {
      "mese": "2027-03",
-     "v": 188
+     "v": 172.84
     },
     {
      "mese": "2027-04",
-     "v": 149.69
+     "v": 142.91
     },
     {
      "mese": "2027-05",
-     "v": 145.23
+     "v": 135.61
     },
     {
      "mese": "2027-06",
-     "v": 150.88
+     "v": 143.45
     },
     {
      "mese": "2027-07",
-     "v": 155.88
+     "v": 146.31
     },
     {
      "mese": "2027-08",
-     "v": 160.55
+     "v": 152.07
     },
     {
      "mese": "2027-09",
-     "v": 161.44
+     "v": 153.63
     },
     {
      "mese": "2027-10",
-     "v": 157.76
+     "v": 148.82
     },
     {
      "mese": "2027-11",
-     "v": 161.44
+     "v": 152.71
     },
     {
      "mese": "2027-12",
-     "v": 162.83
+     "v": 154.37
     },
     {
      "mese": "2028-01",
-     "v": 163.06
+     "v": 158.72
     },
     {
      "mese": "2028-02",
-     "v": 155.23
+     "v": 150.79
     },
     {
      "mese": "2028-03",
-     "v": 147.09
+     "v": 142.88
     },
     {
      "mese": "2028-04",
-     "v": 112.72
+     "v": 109.2
     },
     {
      "mese": "2028-05",
-     "v": 106.38
+     "v": 103.29
     },
     {
      "mese": "2028-06",
-     "v": 105.27
+     "v": 102.18
     },
     {
      "mese": "2028-07",
-     "v": 113.14
+     "v": 110.14
     },
     {
      "mese": "2028-08",
-     "v": 120.72
+     "v": 117.58
     },
     {
      "mese": "2028-09",
-     "v": 124.55
+     "v": 121.56
     },
     {
      "mese": "2028-10",
-     "v": 113.62
+     "v": 110.38
     },
     {
      "mese": "2028-11",
-     "v": 117.82
+     "v": 115.07
     },
     {
      "mese": "2028-12",
-     "v": 116.67
+     "v": 114.5
     },
     {
      "mese": "2029-01",
-     "v": 121.38
+     "v": 119.8
     },
     {
      "mese": "2029-02",
-     "v": 113.18
+     "v": 111.9
     }
    ],
-   "rilevatoAl": "2026-12-05",
+   "rilevatoAl": "2026-12-08",
    "unita": "€/MWh",
    "url": "https://it.tradingview.com/symbols/ICEENDEX-IPB1!/contracts"
   },
-  "notaMercato": "Il PUN continua a salire: novembre 0,249 €/kWh (dato GME), dopo 0,231 a ottobre, e a inizio dicembre i valori giornalieri sono ancora più alti. I futures (5/12) vedono un inverno caro (0,255 €/kWh a dicembre, 0,235-0,224 a gennaio-febbraio), poi un calo verso 0,145-0,16 €/kWh tra primavera ed estate 2027. Oggi conviene il prezzo fisso: le offerte migliori costano tra 0,153 e 0,185 €/kWh, molto meno del PUN attuale.",
+  "notaMercato": "Il PUN resta alto: novembre 0,249 €/kWh (dato GME) e a inizio dicembre i valori giornalieri sono ancora più alti. I futures (8/12) sono scesi: 0,230 €/kWh a dicembre, 0,206-0,198 a gennaio-febbraio, poi un calo verso 0,136-0,154 €/kWh tra primavera e fine 2027. Oggi conviene ancora il prezzo fisso: le offerte migliori costano tra 0,153 e 0,185 €/kWh, meno del PUN atteso per l'inverno.",
   "pun": {
    "fonte": "GME, Prezzo medio per fasce (PUN Index); ottobre 2026 da powergas.it ed energiachiara.it, novembre 2026 da thequestion.it (fasce) e switcho.it (mono) su dati GME",
    "meseCorrente": {
@@ -407,7 +407,7 @@
    "validoDal": "2026-10-01"
   },
   "schema": 1,
-  "updatedAt": "2026-12-07T07:08:49+01:00"
+  "updatedAt": "2026-12-08T07:20:00+01:00"
  },
  "offers": [
   {
@@ -1749,8 +1749,13 @@
  ],
  "status": {
   "lastFull": "2026-12-07T07:08:49+01:00",
-  "lastRun": "2026-12-07T07:08:49+01:00",
+  "lastRun": "2026-12-08T07:20:00+01:00",
   "runs": [
+   {
+    "at": "2026-12-08T07:20:00+01:00",
+    "esito": "parziale",
+    "note": "Giro leggero: aggiornati i futures (8/12, dicembre 229,8 €/MWh, in calo da 255) e la nota di mercato. Offerte A2A ed Edison (scadenza 9/12) ricontrollate su luce-gas.it: invariate. PUN di dicembre: nessuna media con fasce, tenuto il valore vecchio."
+   },
    {
     "at": "2026-12-07T07:08:49+01:00",
     "esito": "parziale",
@@ -1845,18 +1850,13 @@
     "at": "2026-11-17T07:02:05+01:00",
     "esito": "parziale",
     "note": "Giro leggero: Edison Web Luce confermata a 0,189 €/kWh con quota 8 €/mese (luce-gas.it e facile.it 5/11), Edison Dynamic confermata PUN+0,018. Futures non aggiornati: la pagina TradingView mostra prezzi vecchi (~108 €/MWh, non coerenti), lasciati quelli del 14/11. PUN novembre: solo media mono incerta (comparasemplice 0,271 €/kWh all'11/11, selectra 0,446) senza fasce, lasciato com'è. Pagine luce-gas.it dei fornitori (Iren, Engie, Pulsee, NeN, WindTre) non apribili oggi."
-   },
-   {
-    "at": "2026-11-16T07:20+01:00",
-    "esito": "parziale",
-    "note": "Giro completo: A2A Full Luce salita a 0,213 €/kWh (scad. 25/11), Enel Move a 0,25 €/kWh (scad. 30/11), Pulsee Relax Fix scesa a 0,1909 €/kWh; Enel Wow e Illumia SicurInsieme non più in vendita; nuove A2A Start Luce, A2A Click Luce, Illumia Luce Flex. Altre offerte confermate da luce-gas.it 13/11. Futures non aggiornati (lunedì). PUN novembre: fonti incomplete (comparasemplice 0,294 €/kWh senza fasce), lasciato com'è. Iren, Engie Vedo Chiaro, WindTre: pagine non aggiornate dopo la scadenza."
    }
   ],
   "schedule": "ogni giorno alle 6:55 (giro completo lunedì e giovedì)",
   "verifica": {
-   "at": "2026-12-06T07:20:00+01:00",
+   "at": "2026-12-07T07:09:26+01:00",
    "esito": "ok",
-   "note": "Nessun problema (corretto market.updatedAt). Avvisi: PUN di novembre mancante e PUN mese corrente fermo a ottobre (GME non raggiungibile), dispacciamento IV trim. non trovato, Acea Sprint Web/Illumia Flex/WindTre non ricontrollate da 10 giorni. dati.json pubblicato (commit d9934ab)."
+   "note": "Nessun problema. Avvisi: PUN mese corrente fermo a ottobre (nessuna media di dicembre con fasce), dispacciamento IV trim. non trovato, Illumia Luce Flex e WindTre non ricontrollate da 10 giorni. dati.json pubblicato (commit 95c1474)."
   }
  }
 }
