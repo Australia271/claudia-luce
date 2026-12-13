@@ -407,7 +407,7 @@
    "validoDal": "2026-10-01"
   },
   "schema": 1,
-  "updatedAt": "2026-12-12T07:10:00+01:00"
+  "updatedAt": "2026-12-13T07:15:00+01:00"
  },
  "offers": [
   {
@@ -1213,7 +1213,7 @@
    "validoFino": "2026-12-14"
   },
   {
-   "aggiornato": "2026-11-28",
+   "aggiornato": "2026-12-13",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -1355,7 +1355,7 @@
    "verde": true
   },
   {
-   "aggiornato": "2026-12-07",
+   "aggiornato": "2026-12-13",
    "attiva": true,
    "durataMesi": 24,
    "fasce": "mono",
@@ -1745,8 +1745,13 @@
  ],
  "status": {
   "lastFull": "2026-12-07T07:08:49+01:00",
-  "lastRun": "2026-12-12T07:10:00+01:00",
+  "lastRun": "2026-12-13T07:15:00+01:00",
   "runs": [
+   {
+    "at": "2026-12-13T07:15:00+01:00",
+    "esito": "parziale",
+    "note": "Giro leggero: ricontrollate su luce-gas.it Iren 10x3 Luce Verde Variabile (PUN+0,0332, 13,3 €/mese, 30 €/anno) e Lene Leggera Luce 24 (0,1824 €/kWh, 7 €/mese): invariate, scadenza sempre 14/12. Domenica: niente futures. PUN di dicembre: nessuna media affidabile con fasce, tenuto il valore vecchio."
+   },
    {
     "at": "2026-12-12T07:10:00+01:00",
     "esito": "parziale",
@@ -1841,18 +1846,13 @@
     "at": "2026-11-19T07:04:18+01:00",
     "esito": "parziale",
     "note": "Giro completo: futures aggiornati al 19/11 (TradingView di nuovo aggiornato: dic 230,84, gen 226,81 €/MWh). Edison Web Luce salita a 0,1979 €/kWh e offerte Edison rinnovate fino al 25/11; Iren Quick Luce New scesa a 0,1923 €/kWh e offerte Iren rinnovate fino al 30/11; Enel, A2A, Plenitude, E.ON, Hera, Octopus, Sorgenia, Lene, Alperia, Bluenergy, WindTre confermate. Engie, Pulsee Relax Fix e NeN Surf con scadenza 18/11 non ancora rinnovata dalla fonte. PUN novembre: 0,233 €/kWh al 15/11 (comparasemplice) ma senza fasce, lasciato com'è. Nessuna offerta nuova cercata oltre le pagine luce-gas.it."
-   },
-   {
-    "at": "2026-11-18T07:02:37+01:00",
-    "esito": "parziale",
-    "note": "Giro leggero: Engie Vedo Chiaro quota fissa scesa a 3 €/mese (luce-gas.it 12/11); WindTre 50 Special confermata con scadenza 6/1/2027; Edison, E.ON, Engie Punto Fisso, Sorgenia, Lene e Iren confermate ai prezzi esistenti (pagine 12-16/11, scadenze non ancora rinnovate dalla fonte). Pulsee Relax Fix non trovata. Futures non aggiornati: TradingView mostra ancora dati vecchi. PUN novembre: fonti senza fasce affidabili (comparasemplice 0,233 €/kWh al 15/11, incoerente), lasciato com'è."
    }
   ],
   "schedule": "ogni giorno alle 6:55 (giro completo lunedì e giovedì)",
   "verifica": {
-   "at": "2026-12-08T07:25:00+01:00",
+   "at": "2026-12-12T07:20:00+01:00",
    "esito": "ok",
-   "note": "Nessun problema. Avvisi: PUN mese corrente fermo a ottobre, dispacciamento IV trim. non trovato, Illumia Luce Flex e WindTre non ricontrollate da 10 giorni. dati.json pubblicato (commit d68051c)."
+   "note": "Nessun problema. Avvisi: PUN mese corrente fermo a ottobre, futures dell'8/12 (TradingView con dati vecchi), dispacciamento IV trim. non trovato, 5 offerte non ricontrollate da 10 giorni. dati.json pubblicato (commit 73389b8)."
   }
  }
 }
