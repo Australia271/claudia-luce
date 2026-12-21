@@ -117,17 +117,17 @@
    "unita": "€/MWh",
    "url": "https://it.tradingview.com/symbols/ICEENDEX-IPB1!/contracts"
   },
-  "notaMercato": "Il PUN resta alto: novembre 0,249 €/kWh (dato GME) e a dicembre la media fino al 12 è 0,214 €/kWh. I futures (rilevati il 17/12) sono scesi ancora: 0,218 €/kWh a dicembre, 0,187-0,181 a gennaio-febbraio, poi tra 0,133 e 0,155 €/kWh da aprile a fine 2027 (media 2027 circa 0,154). Per l'inverno conviene ancora il prezzo fisso (le offerte migliori costano tra 0,161 e 0,18 €/kWh); un variabile con spread basso può tornare competitivo da primavera.",
+  "notaMercato": "Il PUN resta alto: novembre 0,249 €/kWh e a dicembre la media fino al 20 è 0,238 €/kWh, ma negli ultimi giorni è sceso (0,186 €/kWh il 20/12). I futures (rilevati il 17/12) indicano 0,187-0,181 €/kWh a gennaio-febbraio, poi tra 0,133 e 0,155 €/kWh da aprile a fine 2027. Per l'inverno conviene ancora il prezzo fisso (le offerte migliori costano tra 0,147 e 0,161 €/kWh); un variabile con spread basso può tornare competitivo da primavera.",
   "pun": {
    "fonte": "GME, Prezzo medio per fasce (PUN Index); ottobre 2026 da powergas.it ed energiachiara.it, novembre 2026 da thequestion.it (fasce) e switcho.it (mono) su dati GME",
    "meseCorrente": {
-    "aggiornatoAl": "2026-10-03",
-    "f1": 0.21057,
-    "f2": 0.203236,
-    "f3": 0.194025,
-    "fonte": "a4energie.it su dati GME (dati fino al 3/10, letti il 4/10)",
-    "mese": "2026-10",
-    "mono": 0.202407,
+    "aggiornatoAl": "2026-12-20",
+    "f1": 0.262612,
+    "f2": 0.246197,
+    "f3": 0.218762,
+    "fonte": "a4energie.it su dati GME (media parziale, dati fino al 20/12)",
+    "mese": "2026-12",
+    "mono": 0.238284,
     "parziale": true
    },
    "storico": [
@@ -407,7 +407,7 @@
    "validoDal": "2026-10-01"
   },
   "schema": 1,
-  "updatedAt": "2026-12-20T07:10:00+01:00"
+  "updatedAt": "2026-12-21T07:07:57+01:00"
  },
  "offers": [
   {
@@ -435,7 +435,7 @@
    "validoFino": "2026-12-09"
   },
   {
-   "aggiornato": "2026-12-07",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -456,7 +456,7 @@
    "validoFino": "2027-01-10"
   },
   {
-   "aggiornato": "2026-12-12",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "durataMesi": 24,
    "fasce": "mono",
@@ -478,7 +478,28 @@
    "validoFino": "2026-12-22"
   },
   {
-   "aggiornato": "2026-12-12",
+   "aggiornato": "2026-12-21",
+   "attiva": true,
+   "fasce": "mono",
+   "fonte": {
+    "data": "2026-11-26",
+    "nome": "luce-gas.it (Selectra)",
+    "url": "https://luce-gas.it/fornitori/a2a/offerte"
+   },
+   "fornitore": "A2A Energia",
+   "id": "a2a-smart-casa-luce-piu",
+   "nome": "Smart Casa Luce più",
+   "note": "Include il servizio Zero Pensieri con un intervento tecnico l'anno.",
+   "quotaFissaMese": 11.3,
+   "sconti": [],
+   "spread": {
+    "mono": 0.025
+   },
+   "tipo": "indicizzato",
+   "validoFino": "2027-01-10"
+  },
+  {
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -499,7 +520,7 @@
    "validoFino": "2026-12-22"
   },
   {
-   "aggiornato": "2026-12-12",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -545,7 +566,7 @@
    "verde": true
   },
   {
-   "aggiornato": "2026-12-12",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -568,25 +589,25 @@
    "validoFino": "2027-01-10"
   },
   {
-   "aggiornato": "2026-12-12",
-   "attiva": false,
+   "aggiornato": "2026-12-21",
+   "attiva": true,
    "durataMesi": 12,
    "fasce": "mono",
    "fonte": {
-    "data": "2026-11-25",
+    "data": "2026-12-11",
     "nome": "luce-gas.it (Selectra)",
     "url": "https://luce-gas.it/fornitori/alperia/offerte"
    },
    "fornitore": "Alperia Energia",
    "id": "alperia-smile-easy",
    "nome": "Smile Easy Luce",
-   "note": "Su luce-gas.it (11/12) citata senza prezzo né scadenza: sospesa finché non torna con un prezzo.",
+   "note": "Di nuovo in vendita, prezzo sceso da 0,1584 a 0,1474 €/kWh (luce-gas.it 11/12). Oneri di recesso anticipato.",
    "prezzo": {
-    "mono": 0.1584
+    "mono": 0.1474
    },
    "quotaFissaMese": 9.1,
    "tipo": "fisso",
-   "validoFino": "2026-12-10"
+   "validoFino": "2026-12-22"
   },
   {
    "aggiornato": "2026-10-03",
@@ -614,18 +635,18 @@
    "validoFino": "2026-12-31"
   },
   {
-   "aggiornato": "2026-12-12",
-   "attiva": false,
+   "aggiornato": "2026-12-21",
+   "attiva": true,
    "fasce": "mono",
    "fonte": {
-    "data": "2026-11-13",
+    "data": "2026-12-15",
     "nome": "luce-gas.it (Selectra)",
     "url": "https://luce-gas.it/confronto/offerte-luce"
    },
    "fornitore": "Bluenergy",
    "id": "bluenergy-50-special-web",
    "nome": "50 Special Web",
-   "note": "Su luce-gas.it scadenza 11/12 non rinnovata (scheda 13/11): sospesa finché non torna con un nuovo prezzo.",
+   "note": "Rinnovata fino all'11/2: PUN + 0, 13 €/mese, sconto 50 €/anno (luce-gas.it 15/12).",
    "quotaFissaMese": 13,
    "requisiti": [
     "online"
@@ -640,10 +661,10 @@
     "mono": 0
    },
    "tipo": "indicizzato",
-   "validoFino": "2026-12-11"
+   "validoFino": "2027-02-11"
   },
   {
-   "aggiornato": "2026-12-19",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -673,7 +694,7 @@
    "validoFino": "2026-12-23"
   },
   {
-   "aggiornato": "2026-12-19",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "durataMesi": 12,
    "fasce": "mono",
@@ -700,7 +721,7 @@
    "validoFino": "2026-12-23"
   },
   {
-   "aggiornato": "2026-12-19",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -725,7 +746,7 @@
    "validoFino": "2026-12-23"
   },
   {
-   "aggiornato": "2026-12-19",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "durataMesi": 12,
    "fasce": "mono",
@@ -756,7 +777,7 @@
    "validoFino": "2026-12-23"
   },
   {
-   "aggiornato": "2026-12-19",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -781,7 +802,7 @@
    "validoFino": "2026-12-23"
   },
   {
-   "aggiornato": "2026-12-19",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "durataMesi": 36,
    "fasce": "mono",
@@ -833,7 +854,7 @@
    "validoFino": "2026-10-22"
   },
   {
-   "aggiornato": "2026-12-07",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -852,7 +873,7 @@
    "validoFino": "2027-01-11"
   },
   {
-   "aggiornato": "2026-12-19",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "durataMesi": 24,
    "fasce": "mono",
@@ -921,7 +942,7 @@
    "validoFino": "2026-11-18"
   },
   {
-   "aggiornato": "2026-12-19",
+   "aggiornato": "2026-12-21",
    "attiva": false,
    "durataMesi": 24,
    "fasce": "mono",
@@ -933,7 +954,7 @@
    "fornitore": "Engie",
    "id": "engie-puntofisso-24-mesi-luce",
    "nome": "Energia PuntoFisso 24 mesi",
-   "note": "Sospesa: su luce-gas.it (17/12) ha ancora scadenza 16/12 e dati del 3/12, non risulta rinnovata. Ultimi prezzi: 0,158 €/kWh (F1 0,1618, F2 0,1704, F3 0,1451), 7 €/mese.",
+   "note": "Sospesa: su luce-gas.it ha ancora scadenza 16/12 e dati del 3/12, non risulta rinnovata (ricontrollata il 21/12).",
    "prezzo": {
     "mono": 0.158
    },
@@ -946,7 +967,7 @@
    "validoFino": "2026-12-16"
   },
   {
-   "aggiornato": "2026-12-19",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -967,29 +988,29 @@
    "validoFino": "2027-01-13"
   },
   {
-   "aggiornato": "2026-12-12",
-   "attiva": false,
+   "aggiornato": "2026-12-21",
+   "attiva": true,
    "durataMesi": 12,
    "fasce": "mono",
    "fonte": {
-    "data": "2026-12-04",
+    "data": "2026-12-12",
     "nome": "luce-gas.it (Selectra)",
     "url": "https://luce-gas.it/fornitori/eon/offerte"
    },
    "fornitore": "E.ON",
    "id": "eon-click-verde-luce",
    "nome": "Click Verde Luce",
-   "note": "Su luce-gas.it (11/12) ancora con scadenza 10/12, non rinnovata: sospesa finché non torna con un nuovo prezzo.",
+   "note": "Di nuovo in vendita fino al 21/12, prezzo sceso da 0,1769 a 0,1637 €/kWh (luce-gas.it 12/12). Solo per cambio fornitore.",
    "prezzo": {
-    "mono": 0.1769
+    "mono": 0.1637
    },
    "quotaFissaMese": 9,
    "tipo": "fisso",
-   "validoFino": "2026-12-10",
+   "validoFino": "2026-12-21",
    "verde": true
   },
   {
-   "aggiornato": "2026-12-20",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -1015,41 +1036,41 @@
    "validoFino": "2026-12-21"
   },
   {
-   "aggiornato": "2026-12-12",
-   "attiva": false,
+   "aggiornato": "2026-12-21",
+   "attiva": true,
    "durataMesi": 12,
    "fasce": "mono",
    "fonte": {
-    "data": "2026-12-05",
+    "data": "2026-12-12",
     "nome": "luce-gas.it (Selectra)",
     "url": "https://luce-gas.it/fornitori/eon/offerte"
    },
    "fornitore": "E.ON",
    "id": "eon-insieme",
    "nome": "Insieme Luce",
-   "note": "Su luce-gas.it (11/12) ancora con scadenza 10/12, non rinnovata: sospesa finché non torna con un nuovo prezzo.",
+   "note": "Di nuovo in vendita fino al 21/12, prezzo salito da 0,1529 a 0,1584 €/kWh (luce-gas.it 12/12).",
    "prezzo": {
-    "mono": 0.1529
+    "mono": 0.1584
    },
    "quotaFissaMese": 9,
    "tipo": "fisso",
-   "validoFino": "2026-12-10"
+   "validoFino": "2026-12-21"
   },
   {
-   "aggiornato": "2026-12-12",
-   "attiva": false,
+   "aggiornato": "2026-12-21",
+   "attiva": true,
    "fasce": "mono",
    "fonte": {
-    "data": "2026-11-27",
+    "data": "2026-12-12",
     "nome": "luce-gas.it (Selectra)",
     "url": "https://luce-gas.it/fornitori/eon/offerte"
    },
    "fornitore": "E.ON",
    "id": "eon-luce-click-per-24",
    "nome": "Luce Click Per 24",
-   "note": "Su luce-gas.it (11/12) ancora con scadenza 10/12, non rinnovata: sospesa finché non torna con un nuovo prezzo.",
+   "note": "Di nuovo in vendita fino al 21/12, prezzo sceso da 0,1849 a 0,1794 €/kWh (luce-gas.it 12/12).",
    "prezzo": {
-    "mono": 0.1849
+    "mono": 0.1794
    },
    "quotaFissaMese": 12.1,
    "requisiti": [
@@ -1057,7 +1078,7 @@
    ],
    "sconti": [],
    "tipo": "fisso",
-   "validoFino": "2026-12-10"
+   "validoFino": "2026-12-21"
   },
   {
    "aggiornato": "2026-11-12",
@@ -1087,7 +1108,62 @@
    "validoFino": "2026-11-09"
   },
   {
-   "aggiornato": "2026-12-19",
+   "aggiornato": "2026-12-21",
+   "attiva": true,
+   "fasce": "mono",
+   "fonte": {
+    "data": "2026-11-16",
+    "nome": "luce-gas.it (Selectra)",
+    "url": "https://luce-gas.it/fornitori/fastweb/offerte"
+   },
+   "fornitore": "Fastweb Energia",
+   "id": "fastweb-energia-fix",
+   "nome": "Energia Fix",
+   "note": "Solo per cambio fornitore, con addebito bancario. Quota fissa ridotta per clienti Fastweb o Vodafone (importo non indicato). Durata del prezzo bloccato: la fonte indica 12 mesi in una pagina e 5 anni in un'altra.",
+   "prezzo": {
+    "mono": 0.198
+   },
+   "quotaFissaMese": 13,
+   "requisiti": [
+    "domiciliazione"
+   ],
+   "sconti": [
+    {
+     "descrizione": "Sconto annuo",
+     "euroAnno": 12
+    }
+   ],
+   "tipo": "fisso",
+   "validoFino": "2027-01-11",
+   "verde": true
+  },
+  {
+   "aggiornato": "2026-12-21",
+   "attiva": true,
+   "fasce": "mono",
+   "fonte": {
+    "data": "2026-12-18",
+    "nome": "luce-gas.it (Selectra)",
+    "url": "https://luce-gas.it/fornitori/fastweb/offerte"
+   },
+   "fornitore": "Fastweb Energia",
+   "id": "fastweb-energia-flex",
+   "nome": "Energia Flex",
+   "note": "Solo per cambio fornitore, con addebito bancario. Quota fissa ridotta per clienti Fastweb o Vodafone (importo non indicato).",
+   "quotaFissaMese": 13,
+   "requisiti": [
+    "domiciliazione"
+   ],
+   "sconti": [],
+   "spread": {
+    "mono": 0.026
+   },
+   "tipo": "indicizzato",
+   "validoFino": "2027-01-14",
+   "verde": true
+  },
+  {
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "bonusUnaTantum": 30,
    "fasce": "mono",
@@ -1112,7 +1188,7 @@
    "validoFino": "2027-02-02"
   },
   {
-   "aggiornato": "2026-12-19",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "durataMesi": 12,
    "fasce": "mono",
@@ -1139,7 +1215,28 @@
    "validoFino": "2027-01-20"
   },
   {
-   "aggiornato": "2026-12-12",
+   "aggiornato": "2026-12-21",
+   "attiva": true,
+   "fasce": "mono",
+   "fonte": {
+    "data": "2026-12-14",
+    "nome": "luce-gas.it (Selectra)",
+    "url": "https://luce-gas.it/fornitori/illumia/offerte"
+   },
+   "fornitore": "Illumia",
+   "id": "illumia-energia-libera-flex",
+   "nome": "Energia Libera Flex",
+   "note": "Sostituisce Luce Flex.",
+   "quotaFissaMese": 10,
+   "sconti": [],
+   "spread": {
+    "mono": 0.014
+   },
+   "tipo": "indicizzato",
+   "validoFino": "2027-01-11"
+  },
+  {
+   "aggiornato": "2026-12-21",
    "attiva": false,
    "fasce": "mono",
    "fonte": {
@@ -1150,7 +1247,7 @@
    "fornitore": "Illumia",
    "id": "illumia-luce-flex",
    "nome": "Luce Flex",
-   "note": "Su luce-gas.it scadenza 11/12 non rinnovata (scheda 12/11): sospesa finché non torna con un nuovo prezzo.",
+   "note": "Non più presente su luce-gas.it (14/12): sostituita da Energia Libera Flex.",
    "quotaFissaMese": 10,
    "sconti": [],
    "spread": {
@@ -1208,7 +1305,7 @@
    "validoFino": "2026-12-14"
   },
   {
-   "aggiornato": "2026-12-19",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -1261,11 +1358,11 @@
    "validoFino": "2026-11-01"
   },
   {
-   "aggiornato": "2026-12-20",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
-    "data": "2026-12-16",
+    "data": "2026-12-01",
     "nome": "luce-gas.it (Selectra)",
     "url": "https://luce-gas.it/fornitori/iren/offerte"
    },
@@ -1287,11 +1384,11 @@
    "validoFino": "2026-12-21"
   },
   {
-   "aggiornato": "2026-12-20",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
-    "data": "2026-12-16",
+    "data": "2026-12-01",
     "nome": "luce-gas.it (Selectra)",
     "url": "https://luce-gas.it/fornitori/iren/offerte"
    },
@@ -1308,11 +1405,11 @@
    "validoFino": "2026-12-21"
   },
   {
-   "aggiornato": "2026-12-20",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
-    "data": "2026-12-16",
+    "data": "2026-12-01",
     "nome": "luce-gas.it (Selectra)",
     "url": "https://luce-gas.it/fornitori/iren/offerte"
    },
@@ -1329,11 +1426,11 @@
    "validoFino": "2026-12-21"
   },
   {
-   "aggiornato": "2026-12-20",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
-    "data": "2026-12-16",
+    "data": "2026-12-01",
     "nome": "luce-gas.it (Selectra)",
     "url": "https://luce-gas.it/fornitori/iren/offerte"
    },
@@ -1351,7 +1448,7 @@
    "verde": true
   },
   {
-   "aggiornato": "2026-12-20",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "durataMesi": 24,
    "fasce": "mono",
@@ -1421,6 +1518,27 @@
    "validoFino": "2026-11-10"
   },
   {
+   "aggiornato": "2026-12-21",
+   "attiva": true,
+   "fasce": "mono",
+   "fonte": {
+    "data": "2026-10-21",
+    "nome": "luce-gas.it (Selectra)",
+    "url": "https://luce-gas.it/fornitori/magis-energia/offerte"
+   },
+   "fornitore": "Magis Energia",
+   "id": "magis-mia-luce",
+   "nome": "Mia Luce",
+   "note": "Condizioni economiche valide 12 mesi.",
+   "quotaFissaMese": 10,
+   "sconti": [],
+   "spread": {
+    "mono": 0.0055
+   },
+   "tipo": "indicizzato",
+   "validoFino": "2027-01-20"
+  },
+  {
    "aggiornato": "2026-11-08",
    "attiva": false,
    "fasce": "mono",
@@ -1447,7 +1565,7 @@
    "validoFino": "2026-11-04"
   },
   {
-   "aggiornato": "2026-12-20",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -1526,7 +1644,7 @@
    "verde": true
   },
   {
-   "aggiornato": "2026-12-07",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -1571,7 +1689,7 @@
    "validoFino": "2026-12-03"
   },
   {
-   "aggiornato": "2026-12-19",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "durataMesi": 24,
    "fasce": "mono",
@@ -1596,7 +1714,7 @@
    "validoFino": "2027-01-19"
   },
   {
-   "aggiornato": "2026-12-19",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -1623,7 +1741,7 @@
    "validoFino": "2027-01-19"
   },
   {
-   "aggiornato": "2026-12-05",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -1646,31 +1764,31 @@
    "validoFino": "2027-01-13"
   },
   {
-   "aggiornato": "2026-12-12",
-   "attiva": false,
+   "aggiornato": "2026-12-21",
+   "attiva": true,
    "durataMesi": 12,
    "fasce": "mono",
    "fonte": {
-    "data": "2026-12-03",
+    "data": "2026-12-16",
     "nome": "luce-gas.it (Selectra)",
     "url": "https://luce-gas.it/fornitori/pulsee/offerte"
    },
    "fornitore": "Pulsee",
    "id": "pulsee-relax-fix-luce",
    "nome": "Relax Fix Luce",
-   "note": "Su luce-gas.it (dati 3/12) scadenza 10/12 non rinnovata: sospesa finché non torna con un nuovo prezzo.",
+   "note": "Di nuovo in vendita: 0,1949 €/kWh e 9,5 €/mese fino al 23/12 (luce-gas.it 16/12).",
    "prezzo": {
     "mono": 0.1949
    },
    "quotaFissaMese": 9.5,
    "sconti": [],
    "tipo": "fisso",
-   "validoFino": "2026-12-10",
+   "validoFino": "2026-12-23",
    "verde": true
   },
   {
-   "aggiornato": "2026-12-19",
-   "attiva": false,
+   "aggiornato": "2026-12-21",
+   "attiva": true,
    "durataMesi": 24,
    "fasce": "mono",
    "fonte": {
@@ -1681,16 +1799,16 @@
    "fornitore": "Sorgenia",
    "id": "sorgenia-next-energy-24",
    "nome": "Next Energy 24 Luce",
-   "note": "Sospesa: su luce-gas.it (18/12) prezzo sceso a 0,1539 €/kWh con quota salita a 11,4 €/mese, ma in vendita solo fino al 18/12. Nessuno sconto per la sola luce.",
+   "note": "Rinnovata fino al 14/1: 0,159 €/kWh e 9,5 €/mese (luce-gas.it 18/12). Oneri di recesso anticipato.",
    "prezzo": {
-    "mono": 0.1539
+    "mono": 0.159
    },
-   "quotaFissaMese": 11.4,
+   "quotaFissaMese": 9.5,
    "tipo": "fisso",
-   "validoFino": "2026-12-18"
+   "validoFino": "2027-01-14"
   },
   {
-   "aggiornato": "2026-12-19",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
@@ -1719,11 +1837,11 @@
    "validoFino": "2027-01-14"
   },
   {
-   "aggiornato": "2026-11-18",
+   "aggiornato": "2026-12-21",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
-    "data": "2026-11-14",
+    "data": "2026-12-18",
     "nome": "luce-gas.it (Selectra)",
     "url": "https://luce-gas.it/confronto/offerte-luce-gas"
    },
@@ -1741,9 +1859,14 @@
   }
  ],
  "status": {
-  "lastFull": "2026-12-07T07:08:49+01:00",
-  "lastRun": "2026-12-20T07:10:00+01:00",
+  "lastFull": "2026-12-21T07:07:57+01:00",
+  "lastRun": "2026-12-21T07:07:57+01:00",
   "runs": [
+   {
+    "at": "2026-12-21T07:07:57+01:00",
+    "esito": "ok",
+    "note": "Giro completo: ricontrollate su luce-gas.it 39 offerte. Tornate in vendita: Alperia Smile Easy (0,1474 €/kWh), E.ON Insieme (0,1584), Click Verde (0,1637) e Click Per 24 (0,1794), Pulsee Relax Fix, Bluenergy 50 Special, Sorgenia Next Energy 24 (0,159). Nuove: A2A Smart Casa più, Illumia Energia Libera Flex, Fastweb Fix e Flex, Magis Mia Luce. PUN di dicembre con fasce fino al 20/12 (0,238 €/kWh). Lunedì: niente futures. Papernest saltata (classifica ferma a ottobre)."
+   },
    {
     "at": "2026-12-20T07:10:00+01:00",
     "esito": "ok",
@@ -1838,18 +1961,13 @@
     "at": "2026-11-22T07:01:00+01:00",
     "esito": "parziale",
     "note": "Giro completo (verifica di ieri con problemi): nessun dato aggiornato. Per il terzo giorno le pagine web (luce-gas.it) non si aprono nel giro automatico (permesso di lettura non concesso); la ricerca web non riporta i valori del PUN di novembre. Futures saltati (domenica). Tenuti prezzi, PUN e futures del 19/11."
-   },
-   {
-    "at": "2026-11-21T07:01:20+01:00",
-    "esito": "parziale",
-    "note": "Giro completo (verifica di ieri con problemi): nessun dato aggiornato. Le pagine web (luce-gas.it, TradingView) non si sono potute aprire per il secondo giorno: permesso di lettura non concesso nel giro automatico. Tenuti prezzi, PUN e futures del 19/11; 9 offerte restano con scadenza passata."
    }
   ],
   "schedule": "ogni giorno alle 6:55 (giro completo lunedì e giovedì)",
   "verifica": {
-   "at": "2026-12-19T07:15:00+01:00",
+   "at": "2026-12-20T07:20:00+01:00",
    "esito": "ok",
-   "note": "Nessun problema. Avvisi: PUN mese corrente fermo a ottobre (per dicembre solo media mono), dispacciamento IV trim. non trovato, 10 offerte non ricontrollate da 10 giorni. Pagina futures in copia vecchia: tenuti i dati del 17/12. dati.json ripubblicato con i futures del 17/12 (commit 7a4b6fe)."
+   "note": "Nessun problema. Avvisi: PUN mese corrente fermo a ottobre (per dicembre nessuna media con fasce), dispacciamento IV trim. non trovato, 5 offerte non ricontrollate da 10 giorni. dati.json ripubblicato (commit 049b802), uguale al database."
   }
  }
 }
