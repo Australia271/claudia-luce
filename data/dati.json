@@ -407,7 +407,7 @@
    "validoDal": "2026-10-01"
   },
   "schema": 1,
-  "updatedAt": "2026-12-22T07:00:00+01:00"
+  "updatedAt": "2026-12-23T07:10:00+01:00"
  },
  "offers": [
   {
@@ -988,12 +988,12 @@
    "validoFino": "2027-01-13"
   },
   {
-   "aggiornato": "2026-12-21",
+   "aggiornato": "2026-12-23",
    "attiva": true,
    "durataMesi": 12,
    "fasce": "mono",
    "fonte": {
-    "data": "2026-12-12",
+    "data": "2026-12-22",
     "nome": "luce-gas.it (Selectra)",
     "url": "https://luce-gas.it/fornitori/eon/offerte"
    },
@@ -1006,7 +1006,7 @@
    },
    "quotaFissaMese": 9,
    "tipo": "fisso",
-   "validoFino": "2026-12-21",
+   "validoFino": "2027-01-11",
    "verde": true
   },
   {
@@ -1036,12 +1036,12 @@
    "validoFino": "2027-01-11"
   },
   {
-   "aggiornato": "2026-12-21",
+   "aggiornato": "2026-12-23",
    "attiva": true,
    "durataMesi": 12,
    "fasce": "mono",
    "fonte": {
-    "data": "2026-12-12",
+    "data": "2026-12-22",
     "nome": "luce-gas.it (Selectra)",
     "url": "https://luce-gas.it/fornitori/eon/offerte"
    },
@@ -1054,7 +1054,7 @@
    },
    "quotaFissaMese": 9,
    "tipo": "fisso",
-   "validoFino": "2026-12-21"
+   "validoFino": "2027-01-11"
   },
   {
    "aggiornato": "2026-12-22",
@@ -1764,14 +1764,14 @@
    "validoFino": "2027-01-13"
   },
   {
-   "aggiornato": "2026-12-21",
+   "aggiornato": "2026-12-23",
    "attiva": true,
    "durataMesi": 12,
    "fasce": "mono",
    "fonte": {
-    "data": "2026-12-16",
+    "data": "2026-12-23",
     "nome": "luce-gas.it (Selectra)",
-    "url": "https://luce-gas.it/fornitori/pulsee/offerte"
+    "url": "https://luce-gas.it/fornitori/pulsee/offerte/relax-luce-gas"
    },
    "fornitore": "Pulsee",
    "id": "pulsee-relax-fix-luce",
@@ -1860,8 +1860,13 @@
  ],
  "status": {
   "lastFull": "2026-12-21T07:07:57+01:00",
-  "lastRun": "2026-12-22T07:00:00+01:00",
+  "lastRun": "2026-12-23T07:10:00+01:00",
   "runs": [
+   {
+    "at": "2026-12-23T07:10:00+01:00",
+    "esito": "parziale",
+    "note": "Giro leggero: ricontrollate su luce-gas.it le offerte in scadenza fino al 24/12. E.ON Insieme (0,1584) e Click Verde (0,1637) rinnovate invariate all'11/01. Pulsee Relax Fix (0,1949) ed Edison (5 offerte) invariate, scadenza sempre 23/12. Iren e Lene Leggera 24 ancora con scadenza 21/12, Alperia Smile Easy senza dati, pagina A2A non leggibile: tenuti i valori. Futures: TradingView mostra quotazioni vecchie, tenuti quelli del 17/12. PUN di dicembre: nessun dato nuovo, tenuto quello al 20/12."
+   },
    {
     "at": "2026-12-22T07:00:00+01:00",
     "esito": "ok",
@@ -1956,18 +1961,13 @@
     "at": "2026-11-24T07:01:08+01:00",
     "esito": "parziale",
     "note": "Giro completo (verifica di ieri con problemi): nessun dato aggiornato. Per il quinto giorno le pagine web (luce-gas.it, TradingView) non si aprono nel giro automatico (permesso di lettura non concesso); le ricerche web non riportano valori del PUN di novembre né dei futures. Tenuti prezzi, PUN e futures del 19/11."
-   },
-   {
-    "at": "2026-11-23T07:01:37+01:00",
-    "esito": "parziale",
-    "note": "Giro completo (lunedì): nessun dato aggiornato. Per il quarto giorno le pagine web (luce-gas.it) non si aprono nel giro automatico (permesso di lettura non concesso); la ricerca web non riporta valori affidabili del PUN di novembre. Futures saltati (lunedì). Tenuti prezzi, PUN e futures del 19/11."
    }
   ],
   "schedule": "ogni giorno alle 6:55 (giro completo lunedì e giovedì)",
   "verifica": {
-   "at": "2026-12-21T07:08:54+01:00",
+   "at": "2026-12-22T07:03:00+01:00",
    "esito": "ok",
-   "note": "Nessun problema, 42 offerte attive. Avviso: dispacciamento IV trim. non trovato. dati.json ripubblicato (commit 8053218), uguale al database."
+   "note": "Nessun problema, 42 offerte attive. Avvisi: futures del 17/12, dispacciamento IV trim. non trovato, 7 offerte (Iren, Lene, E.ON Insieme e Click Verde) con scadenza 21/12 non ancora rinnovata sulle pagine. dati.json ripubblicato (commit b8f2f7c), uguale al database."
   }
  }
 }
