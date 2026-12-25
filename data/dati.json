@@ -407,7 +407,7 @@
    "validoDal": "2026-10-01"
   },
   "schema": 1,
-  "updatedAt": "2026-12-24T07:25:00+01:00"
+  "updatedAt": "2026-12-25T07:02:00+01:00"
  },
  "offers": [
   {
@@ -664,11 +664,11 @@
    "validoFino": "2027-02-11"
   },
   {
-   "aggiornato": "2026-12-21",
+   "aggiornato": "2026-12-25",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
-    "data": "2026-12-17",
+    "data": "2026-12-24",
     "nome": "luce-gas.it (Selectra)",
     "url": "https://luce-gas.it/fornitori/edison/offerte"
    },
@@ -691,22 +691,22 @@
     "spread": 0.023
    },
    "tipo": "indicizzato",
-   "validoFino": "2026-12-23"
+   "validoFino": "2027-01-06"
   },
   {
-   "aggiornato": "2026-12-21",
+   "aggiornato": "2026-12-25",
    "attiva": true,
    "durataMesi": 12,
    "fasce": "mono",
    "fonte": {
-    "data": "2026-12-17",
+    "data": "2026-12-24",
     "nome": "luce-gas.it (Selectra)",
     "url": "https://luce-gas.it/fornitori/edison/offerte"
    },
    "fornitore": "Edison Energia",
    "id": "edison-easy-fix",
    "nome": "Easy Fix Luce",
-   "note": "Confermato 0,239 €/kWh (luce-gas.it 3/12). Bioraria: F1 0,2399 e F23 0,2386 €/kWh.",
+   "note": "Confermato 0,239 €/kWh (luce-gas.it 24/12). Bioraria: F1 0,2399 e F23 0,2386 €/kWh.",
    "prezzo": {
     "mono": 0.239
    },
@@ -718,14 +718,14 @@
     }
    ],
    "tipo": "fisso",
-   "validoFino": "2026-12-23"
+   "validoFino": "2027-01-06"
   },
   {
-   "aggiornato": "2026-12-21",
+   "aggiornato": "2026-12-25",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
-    "data": "2026-12-17",
+    "data": "2026-12-24",
     "nome": "luce-gas.it (Selectra)",
     "url": "https://luce-gas.it/fornitori/edison/offerte"
    },
@@ -743,22 +743,22 @@
     "mono": 0.022
    },
    "tipo": "indicizzato",
-   "validoFino": "2026-12-23"
+   "validoFino": "2027-01-06"
   },
   {
-   "aggiornato": "2026-12-21",
+   "aggiornato": "2026-12-25",
    "attiva": true,
    "durataMesi": 12,
    "fasce": "mono",
    "fonte": {
-    "data": "2026-12-17",
+    "data": "2026-12-24",
     "nome": "luce-gas.it (Selectra)",
     "url": "https://luce-gas.it/fornitori/edison/offerte"
    },
    "fornitore": "Edison Energia",
    "id": "edison-web-luce",
    "nome": "Web Luce",
-   "note": "Confermato 0,213 €/kWh e 9,5 €/mese (luce-gas.it 10/12). Bioraria: F1 0,216 e F23 0,212 €/kWh.",
+   "note": "Confermato 0,213 €/kWh e 9,5 €/mese (luce-gas.it 24/12). Bioraria: F1 0,216 e F23 0,212 €/kWh.",
    "prezzo": {
     "mono": 0.213
    },
@@ -774,14 +774,14 @@
     }
    ],
    "tipo": "fisso",
-   "validoFino": "2026-12-23"
+   "validoFino": "2027-01-06"
   },
   {
-   "aggiornato": "2026-12-21",
+   "aggiornato": "2026-12-25",
    "attiva": true,
    "fasce": "mono",
    "fonte": {
-    "data": "2026-12-17",
+    "data": "2026-12-24",
     "nome": "luce-gas.it (Selectra)",
     "url": "https://luce-gas.it/fornitori/edison/offerte"
    },
@@ -799,7 +799,7 @@
     "mono": 0
    },
    "tipo": "indicizzato",
-   "validoFino": "2026-12-23"
+   "validoFino": "2027-01-06"
   },
   {
    "aggiornato": "2026-12-21",
@@ -1881,8 +1881,13 @@
  ],
  "status": {
   "lastFull": "2026-12-24T07:25:00+01:00",
-  "lastRun": "2026-12-24T07:25:00+01:00",
+  "lastRun": "2026-12-25T07:02:00+01:00",
   "runs": [
+   {
+    "at": "2026-12-25T07:02:00+01:00",
+    "esito": "parziale",
+    "note": "Giro leggero: Edison (Web Luce, Super Flex, Dynamic, World, Easy Fix) rinnovate su luce-gas.it il 24/12 a prezzi invariati, nuova scadenza 06/01/2027. Futures: TradingView mostra quotazioni vecchie (Natale, borsa chiusa), tenuti quelli del 17/12. PUN di dicembre: nessuna media aggiornata trovata. Tariffe I trim. 2027: ARERA non le ha ancora pubblicate."
+   },
    {
     "at": "2026-12-24T07:25:00+01:00",
     "esito": "parziale",
@@ -1977,18 +1982,13 @@
     "at": "2026-11-26T07:01:38+01:00",
     "esito": "parziale",
     "note": "Giro completo (giovedì): nessun dato aggiornato. Per il settimo giorno le pagine web (luce-gas.it, TradingView) non si aprono nel giro automatico (permesso di lettura non concesso); la ricerca web dà solo titoli, senza valori del PUN di novembre. Tenuti prezzi, PUN e futures del 19/11."
-   },
-   {
-    "at": "2026-11-25T07:05:00+01:00",
-    "esito": "parziale",
-    "note": "Giro completo (verifica di ieri con problemi): nessun dato aggiornato. Per il sesto giorno le pagine web (luce-gas.it, TradingView) non si aprono nel giro automatico (permesso di lettura non concesso); le ricerche web danno solo titoli, senza valori del PUN di novembre né dei futures. Tenuti prezzi, PUN e futures del 19/11."
    }
   ],
   "schedule": "ogni giorno alle 6:55 (giro completo lunedì e giovedì)",
   "verifica": {
-   "at": "2026-12-23T07:20:00+01:00",
+   "at": "2026-12-24T07:30:00+01:00",
    "esito": "ok",
-   "note": "Nessun problema, 42 offerte attive. Avvisi: futures del 17/12, dispacciamento IV trim. non trovato, 9 offerte (A2A, Alperia Smile Easy, Iren, Lene Leggera 24) con scadenza passata non ancora rinnovata sulle pagine. dati.json ripubblicato (commit 62264a5), uguale al database."
+   "note": "Nessun problema, 44 offerte attive. Avvisi: futures del 17/12, dispacciamento IV trim. non trovato, 5 offerte Edison con scadenza 23/12 non ancora rinnovata su luce-gas.it. dati.json ripubblicato (commit 266fffa), uguale al database."
   }
  }
 }
