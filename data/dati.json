@@ -407,7 +407,7 @@
    "validoDal": "2026-10-01"
   },
   "schema": 1,
-  "updatedAt": "2026-12-25T07:02:00+01:00"
+  "updatedAt": "2026-12-26T07:01:00+01:00"
  },
  "offers": [
   {
@@ -1881,8 +1881,13 @@
  ],
  "status": {
   "lastFull": "2026-12-24T07:25:00+01:00",
-  "lastRun": "2026-12-25T07:02:00+01:00",
+  "lastRun": "2026-12-26T07:01:00+01:00",
   "runs": [
+   {
+    "at": "2026-12-26T07:01:00+01:00",
+    "esito": "parziale",
+    "note": "Giro leggero: nessuna offerta in scadenza entro domani e nessuna segnalata dalla verifica, offerte invariate. PUN di dicembre: nessuna media parziale più recente del 20/12 trovata, valori lasciati com'erano. Futures: TradingView mostra ancora quotazioni vecchie (copia in cache), lasciati quelli del 17/12."
+   },
    {
     "at": "2026-12-25T07:02:00+01:00",
     "esito": "parziale",
@@ -1977,18 +1982,13 @@
     "at": "2026-11-27T07:01:38+01:00",
     "esito": "parziale",
     "note": "Giro completo (verifica di ieri con problemi): nessun dato aggiornato. Per l'ottavo giorno le pagine web (luce-gas.it, TradingView) non si aprono nel giro automatico (permesso di lettura non concesso); le ricerche web danno solo titoli, senza valori del PUN di novembre né dei futures. Tenuti prezzi, PUN e futures del 19/11."
-   },
-   {
-    "at": "2026-11-26T07:01:38+01:00",
-    "esito": "parziale",
-    "note": "Giro completo (giovedì): nessun dato aggiornato. Per il settimo giorno le pagine web (luce-gas.it, TradingView) non si aprono nel giro automatico (permesso di lettura non concesso); la ricerca web dà solo titoli, senza valori del PUN di novembre. Tenuti prezzi, PUN e futures del 19/11."
    }
   ],
   "schedule": "ogni giorno alle 6:55 (giro completo lunedì e giovedì)",
   "verifica": {
-   "at": "2026-12-24T07:30:00+01:00",
+   "at": "2026-12-25T07:08:00+01:00",
    "esito": "ok",
-   "note": "Nessun problema, 44 offerte attive. Avvisi: futures del 17/12, dispacciamento IV trim. non trovato, 5 offerte Edison con scadenza 23/12 non ancora rinnovata su luce-gas.it. dati.json ripubblicato (commit 266fffa), uguale al database."
+   "note": "Nessun problema, 44 offerte attive. Avvisi: futures del 17/12, PUN di dicembre al 20/12, dispacciamento IV trim. non trovato. dati.json ripubblicato (commit ded0aef), uguale al database."
   }
  }
 }
