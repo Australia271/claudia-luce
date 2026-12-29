@@ -407,7 +407,7 @@
    "validoDal": "2026-10-01"
   },
   "schema": 1,
-  "updatedAt": "2026-12-28T07:03:00+01:00"
+  "updatedAt": "2026-12-29T07:10:00+01:00"
  },
  "offers": [
   {
@@ -1881,8 +1881,13 @@
  ],
  "status": {
   "lastFull": "2026-12-28T07:03:00+01:00",
-  "lastRun": "2026-12-28T07:03:00+01:00",
+  "lastRun": "2026-12-29T07:10:00+01:00",
   "runs": [
+   {
+    "at": "2026-12-29T07:10:00+01:00",
+    "esito": "parziale",
+    "note": "Giro leggero: le 4 offerte Iren con scadenza 28/12 ricontrollate su luce-gas.it (pagina ancora del 24/12), prezzi invariati e nessuna nuova scadenza pubblicata. PUN di dicembre: nessuna media parziale affidabile più recente del 20/12, tenuti i valori. Futures: la pagina TradingView mostra quotazioni vecchie, tenuti quelli del 17/12. Tariffe e dispacciamento I trim. 2027: ARERA non li ha ancora pubblicati."
+   },
    {
     "at": "2026-12-28T07:03:00+01:00",
     "esito": "parziale",
@@ -1977,18 +1982,13 @@
     "at": "2026-11-29T07:00:00+01:00",
     "esito": "parziale",
     "note": "Giro leggero: da ricontrollare 9 offerte in scadenza il 30/11 (Iren x4, Enel Fix Web e Move, Lene Leggera 36, Octopus Flex, NeN Surf), ma le pagine di luce-gas.it non si aprono nel giro automatico (permesso non concesso): tenuti i valori esistenti. PUN di novembre: la ricerca dà solo titoli, tenuto il valore vecchio. Futures saltati (domenica)."
-   },
-   {
-    "at": "2026-11-28T07:07:34+01:00",
-    "esito": "parziale",
-    "note": "Giro completo (richiesto da Filippo): pagine web di nuovo leggibili. Futures aggiornati al 28/11 (dic 245, gen 232 €/MWh). Ricontrollate 35 offerte da luce-gas.it: prezzi cambiati per A2A Click (0,185), Edison Web (0,21) ed Easy Fix (0,239), E.ON Luce Click Per 24 (0,1849), Hera Special Flat (0,2166, 13 €/mese), Pulsee Relax Fix (0,2025); scadenze rinnovate. Non più in vendita: E.ON Insieme, Engie Punto Fisso 12, Plenitude Fixa Time 24, Lene Leggera 24; nuove Engie PuntoFisso 24 mesi (0,158), Plenitude Fixa Black Friday (0,1606), Lene Leggera 36 (0,1734). PUN di novembre per fasce non trovato (a4energie e Segugio non leggibili): tenuto quello vecchio."
    }
   ],
   "schedule": "ogni giorno alle 6:55 (giro completo lunedì e giovedì)",
   "verifica": {
-   "at": "2026-12-27T07:15:00+01:00",
+   "at": "2026-12-28T07:08:00+01:00",
    "esito": "ok",
-   "note": "Nessun problema, 44 offerte attive. Avvisi: futures del 17/12, PUN di dicembre al 20/12, dispacciamento IV trim. non trovato. dati.json ripubblicato (commit 0ad186f), uguale al database."
+   "note": "Nessun problema, 44 offerte attive. Avvisi: futures del 17/12, PUN di dicembre al 20/12, dispacciamento IV trim. non trovato. dati.json ripubblicato (commit 3dd58a5), uguale al database."
   }
  }
 }
