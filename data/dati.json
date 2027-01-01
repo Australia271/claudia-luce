@@ -407,7 +407,7 @@
    "validoDal": "2026-10-01"
   },
   "schema": 1,
-  "updatedAt": "2026-12-31T07:40:00+01:00"
+  "updatedAt": "2027-01-01T07:03:00+01:00"
  },
  "offers": [
   {
@@ -610,29 +610,29 @@
    "validoFino": "2027-01-10"
   },
   {
-   "aggiornato": "2026-10-03",
+   "aggiornato": "2027-01-01",
    "attiva": true,
    "dispacciamento": "incluso",
    "durataMesi": 3,
    "fasce": "bi",
    "fonte": {
-    "data": "2026-10-01",
-    "nome": "Servizio Elettrico Nazionale",
-    "url": "https://www.servizioelettriconazionale.it/it-IT/tariffe/uso-domestico/biorarie/residente"
+    "data": "2027-01-01",
+    "nome": "ARERA, valori materia energia maggior tutela (I trim. 2027)",
+    "url": "https://www.arera.it/consumatori/valori-della-materia-energia-per-il-servizio-di-maggior-tutela"
    },
    "fornitore": "Servizio di tutela (ARERA)",
    "id": "arera-vulnerabilita",
-   "nome": "Tutela della vulnerabilità ott-dic 2026",
+   "nome": "Tutela della vulnerabilità gen-mar 2027",
    "note": "Solo per clienti vulnerabili (over 75, bonus sociale, disabilità, ecc.). Prezzo aggiornato da ARERA ogni trimestre: qui è applicato a tutti i 12 mesi.",
    "perdite": "incluse",
    "prezzo": {
-    "f1": 0.27379,
-    "f23": 0.27781
+    "f1": 0.24378,
+    "f23": 0.24444
    },
    "quotaFissaMese": 3.524,
    "solo": "vulnerabili",
    "tipo": "regolato",
-   "validoFino": "2026-12-31"
+   "validoFino": "2027-03-31"
   },
   {
    "aggiornato": "2026-12-31",
@@ -1881,8 +1881,13 @@
  ],
  "status": {
   "lastFull": "2026-12-31T07:40:00+01:00",
-  "lastRun": "2026-12-31T07:40:00+01:00",
+  "lastRun": "2027-01-01T07:03:00+01:00",
   "runs": [
+   {
+    "at": "2027-01-01T07:03:00+01:00",
+    "esito": "parziale",
+    "note": "Giro leggero: tutela vulnerabili aggiornata al I trim. 2027 dai valori ARERA (F1 0,24378, F23 0,24444 €/kWh, quota fissa 3,524 €/mese invariata). Tariffe di trasporto e oneri I trim. 2027: SEN mostra ancora ott-dic e ARERA non pubblica i valori in pagina, tenuti quelli del IV trim. (scaduti il 31/12). Octopus Flex: luce-gas.it (30/12) ancora con scadenza 31/12, tenuti i valori. Futures: TradingView mostra una copia vecchia, tenuti quelli del 23/12. PUN: nessuna media di dicembre più recente del 29/12."
+   },
    {
     "at": "2026-12-31T07:40:00+01:00",
     "esito": "parziale",
@@ -1977,18 +1982,13 @@
     "at": "2026-12-05T07:55:00+01:00",
     "esito": "parziale",
     "note": "Giro leggero: futures aggiornati (TradingView 5/12) e nota di mercato. Ricontrollate su luce-gas.it (3-4/12) le 22 offerte scadute: nuove scadenze per tutte; prezzi cambiati per Edison Web Luce (0,213, quota 9,5), Iren Quick 0,2033, Revolution 0,2499, Smart No Stress 0,1894, Stay 0,1804, Pulsee Relax Fix 0,1949, Sorgenia PUNtuale spread 0,01. Disattivate Lene Leggera 36 e Plenitude Fixa Black Friday. PUN di novembre: GME non raggiungibile, tenuto il valore vecchio."
-   },
-   {
-    "at": "2026-12-01T07:01:03+01:00",
-    "esito": "parziale",
-    "note": "Giro leggero: nessun dato cambiato. Le pagine di luce-gas.it e TradingView non si aprono nel giro automatico (permesso non concesso): 18 offerte scadute o in scadenza (Enel, Iren, Edison, Engie, Pulsee, Lene, NeN, Octopus) non ricontrollate, tenuti i valori. PUN di novembre: la ricerca dà solo titoli, tenuto il valore vecchio. Futures: nessun valore trovato, tenuti quelli del 28/11."
    }
   ],
   "schedule": "ogni giorno alle 6:55 (giro completo lunedì e giovedì)",
   "verifica": {
-   "at": "2026-12-30T07:20:00+01:00",
+   "at": "2026-12-31T07:50:00+01:00",
    "esito": "ok",
-   "note": "Nessun problema, 44 offerte attive. Avvisi: futures del 17/12, PUN di dicembre al 20/12, dispacciamento non del trimestre, tariffe I trim. 2027 non ancora pubblicate (le attuali valgono fino al 31/12). dati.json ripubblicato (commit 6d98b9d), uguale al database."
+   "note": "Nessun problema, 44 offerte attive. Avvisi: futures del 23/12, dispacciamento non del trimestre, tariffe I trim. 2027 non ancora pubblicate in dettaglio (le attuali valgono fino al 31/12). dati.json ripubblicato (commit 4753fa4), uguale al database."
   }
  }
 }
