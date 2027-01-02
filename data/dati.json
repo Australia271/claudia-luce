@@ -2,122 +2,122 @@
  "schema": 1,
  "market": {
   "forward": {
-   "fonte": "ICE Endex, Italian Power Base futures (quotazioni via TradingView, copia del 23/12)",
+   "fonte": "ICE Endex, Italian Power Base futures (quotazioni via TradingView, copia del 01/01/2027)",
    "mesi": [
     {
-     "mese": "2026-12",
-     "v": 219.11
-    },
-    {
      "mese": "2027-01",
-     "v": 194.49
+     "v": 177.92
     },
     {
      "mese": "2027-02",
-     "v": 188.65
+     "v": 178.54
     },
     {
      "mese": "2027-03",
-     "v": 170
+     "v": 158.84
     },
     {
      "mese": "2027-04",
-     "v": 146.97
+     "v": 142.44
     },
     {
      "mese": "2027-05",
-     "v": 140.7
+     "v": 138.65
     },
     {
      "mese": "2027-06",
-     "v": 147
+     "v": 145.04
     },
     {
      "mese": "2027-07",
-     "v": 150.81
+     "v": 147.9
     },
     {
      "mese": "2027-08",
-     "v": 156.81
+     "v": 154.33
     },
     {
      "mese": "2027-09",
-     "v": 158.19
+     "v": 156.04
     },
     {
      "mese": "2027-10",
-     "v": 154.1
+     "v": 150.24
     },
     {
      "mese": "2027-11",
-     "v": 157.64
+     "v": 153.7
     },
     {
      "mese": "2027-12",
-     "v": 158.98
+     "v": 155.2
     },
     {
      "mese": "2028-01",
-     "v": 160.59
+     "v": 158.22
     },
     {
      "mese": "2028-02",
-     "v": 153.75
+     "v": 151.64
     },
     {
      "mese": "2028-03",
-     "v": 147.3
+     "v": 145.39
     },
     {
      "mese": "2028-04",
-     "v": 113.01
+     "v": 112.45
     },
     {
      "mese": "2028-05",
-     "v": 106.47
+     "v": 106.1
     },
     {
      "mese": "2028-06",
-     "v": 105.93
+     "v": 105.72
     },
     {
      "mese": "2028-07",
-     "v": 116.36
+     "v": 116.19
     },
     {
      "mese": "2028-08",
-     "v": 122.47
+     "v": 122.35
     },
     {
      "mese": "2028-09",
-     "v": 125.5
+     "v": 125.43
     },
     {
      "mese": "2028-10",
-     "v": 116.34
+     "v": 119.11
     },
     {
      "mese": "2028-11",
-     "v": 122.75
+     "v": 125.62
     },
     {
      "mese": "2028-12",
-     "v": 123.72
+     "v": 126.73
     },
     {
      "mese": "2029-01",
-     "v": 132.46
+     "v": 133.82
     },
     {
      "mese": "2029-02",
-     "v": 125.15
+     "v": 126.57
+    },
+    {
+     "mese": "2029-03",
+     "v": 118.95
     }
    ],
-   "rilevatoAl": "2026-12-23",
+   "rilevatoAl": "2027-01-02",
    "unita": "€/MWh",
    "url": "https://it.tradingview.com/symbols/ICEENDEX-IPB1!/contracts"
   },
-  "notaMercato": "Il PUN resta alto ma scende: novembre 0,249 €/kWh, dicembre 0,220 €/kWh di media fino al 29. I futures (rilevati il 23/12) indicano 0,194-0,189 €/kWh a gennaio-febbraio, poi tra 0,141 e 0,159 €/kWh da aprile a fine 2027. Per l'inverno conviene ancora il prezzo fisso (le offerte migliori costano tra 0,140 e 0,160 €/kWh); un variabile con spread basso può tornare competitivo da primavera.",
+  "notaMercato": "Il PUN resta alto ma scende: novembre 0,249 €/kWh, dicembre 0,220 €/kWh di media fino al 29. I futures (rilevati il 1/1) indicano circa 0,178 €/kWh a gennaio-febbraio, poi tra 0,139 e 0,159 €/kWh da marzo a fine 2027. Per l'inverno conviene ancora il prezzo fisso (le offerte migliori costano tra 0,140 e 0,160 €/kWh); un variabile con spread basso può tornare competitivo da primavera.",
   "pun": {
    "fonte": "GME, Prezzo medio per fasce (PUN Index); ottobre 2026 da powergas.it ed energiachiara.it, novembre 2026 da thequestion.it (fasce) e switcho.it (mono) su dati GME",
    "meseCorrente": {
@@ -407,7 +407,7 @@
    "validoDal": "2026-10-01"
   },
   "schema": 1,
-  "updatedAt": "2027-01-01T07:03:00+01:00"
+  "updatedAt": "2027-01-02T07:20:00+01:00"
  },
  "offers": [
   {
@@ -1881,8 +1881,13 @@
  ],
  "status": {
   "lastFull": "2026-12-31T07:40:00+01:00",
-  "lastRun": "2027-01-01T07:03:00+01:00",
+  "lastRun": "2027-01-02T07:20:00+01:00",
   "runs": [
+   {
+    "at": "2027-01-02T07:20:00+01:00",
+    "esito": "parziale",
+    "note": "Giro leggero: futures aggiornati (copia TradingView del 1/1, gennaio 177,9 €/MWh, da marzo a fine 2027 tra 139 e 159) e nota di mercato. Octopus Flex: luce-gas.it (30/12) ancora con scadenza 31/12, tenuti i valori. Tariffe di trasporto e oneri I trim. 2027: ARERA non pubblica ancora i valori in chiaro (tabelle 2027 vuote), tenuti quelli del IV trim. PUN di dicembre: nessuna media più recente del 29/12."
+   },
    {
     "at": "2027-01-01T07:03:00+01:00",
     "esito": "parziale",
@@ -1977,18 +1982,13 @@
     "at": "2026-12-06T07:10:00+01:00",
     "esito": "parziale",
     "note": "Giro leggero (domenica, niente futures): nessun dato cambiato. GME e luce-gas.it non raggiungibili dal giro automatico (permesso non concesso): PUN di novembre non aggiunto, Acea Sprint Web (scade il 6/12) non ricontrollata. PUN di dicembre: trovati solo valori giornalieri (~0,31-0,32 €/kWh il 3-4/12) senza fasce, tenuti i valori vecchi."
-   },
-   {
-    "at": "2026-12-05T07:55:00+01:00",
-    "esito": "parziale",
-    "note": "Giro leggero: futures aggiornati (TradingView 5/12) e nota di mercato. Ricontrollate su luce-gas.it (3-4/12) le 22 offerte scadute: nuove scadenze per tutte; prezzi cambiati per Edison Web Luce (0,213, quota 9,5), Iren Quick 0,2033, Revolution 0,2499, Smart No Stress 0,1894, Stay 0,1804, Pulsee Relax Fix 0,1949, Sorgenia PUNtuale spread 0,01. Disattivate Lene Leggera 36 e Plenitude Fixa Black Friday. PUN di novembre: GME non raggiungibile, tenuto il valore vecchio."
    }
   ],
   "schedule": "ogni giorno alle 6:55 (giro completo lunedì e giovedì)",
   "verifica": {
-   "at": "2026-12-31T07:50:00+01:00",
-   "esito": "ok",
-   "note": "Nessun problema, 44 offerte attive. Avvisi: futures del 23/12, dispacciamento non del trimestre, tariffe I trim. 2027 non ancora pubblicate in dettaglio (le attuali valgono fino al 31/12). dati.json ripubblicato (commit 4753fa4), uguale al database."
+   "at": "2027-01-01T07:10:00+01:00",
+   "esito": "problemi",
+   "note": "Tariffe di trasporto e oneri scadute il 31/12: i valori del I trim. 2027 non sono ancora pubblicati in chiaro (SEN ferma a ott-dic). Avvisi: futures del 23/12, Octopus Flex con scadenza 31/12, 7 offerte non ricontrollate da 10 giorni. dati.json ripubblicato (commit a11c2ee), uguale al database."
   }
  }
 }
